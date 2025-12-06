@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Postar</title>
+<style>
+    body {
+        margin:0; font-family:Arial;
+        background: linear-gradient(135deg, #d8e6ff, #f5f1e6);
+        display:flex; justify-content:center; align-items:center;
+        height:100vh;
+    }
+    .card {
+        background:white; width:350px;
+        padding:25px; border-radius:15px;
+        text-align:center;
+        box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    }
+    textarea {
+        width:100%; height:100px;
+        padding:10px; border-radius:10px;
+        border:1px solid #aaa; resize:none;
+    }
+    input { margin:10px 0;
+    }
+
+    button {
+        width:100%; padding:12px;
+        background:#6d87ff; color:white;
+        border:none; border-radius:10px;
+        cursor:pointer;
+    }
+    
+    .navbar {
+        position:fixed; 
+        bottom:0; 
+        left:0;
+        width:100%; 
+        background:white;
+        border-top:1px solid #ccc;
+        padding:12px 0;
+        display:flex; 
+        justify-content:space-around;
+    }
+
+    .navbar a { 
+        text-decoration:none; 
+        color:#6d87ff; 
+        font-weight:bold; 
+    }
+
+</style>
+</head>
+<body>
+<div class="card">
+    <h2>Nova Postagem</h2>
+    <input type="file">
+    <textarea placeholder="Escreva uma legenda..."></textarea>
+    <button onclick="window.location.href='/HTML/index.html'">Postar</button>
+
+    <div class="navbar">
+        <a href="index.html">Home</a>
+        <a href="perfil.html">Perfil</a>
+        <a href="suporte.html">Suporte</a>
+    </div>
+    
+</div>
+</body>
+</html>

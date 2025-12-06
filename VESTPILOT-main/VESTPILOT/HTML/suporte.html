@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Suporte</title>
+<style>
+    body {
+        margin:0;
+        font-family:Arial, sans-serif;
+        background: linear-gradient(135deg, #d8e6ff, #f5f1e6);
+        display:flex;
+        justify-content:center;
+        align-items:flex-start;
+        padding-top:50px;
+        height:100vh;
+    }
+
+    .card {
+        background:white;
+        width:350px;
+        padding:25px;
+        border-radius:15px;
+        box-shadow:0 4px 15px rgba(0,0,0,0.1);
+        text-align:center;
+    }
+
+    h2 {
+        margin-bottom:10px;
+        color:#6d87ff;
+    }
+
+    p {
+        font-size:14px;
+        color:#444;
+        margin-bottom:15px;
+    }
+
+    input, textarea {
+        width:100%;
+        padding:12px;
+        margin:10px 0;
+        border-radius:10px;
+        border:1px solid #bbb;
+        font-size:14px;
+    }
+
+    textarea {
+        height:120px;
+        resize:none;
+    }
+
+    button {
+        width:100%;
+        padding:12px;
+        border:none;
+        border-radius:10px;
+        background:#6d87ff;
+        color:white;
+        font-size:16px;
+        cursor:pointer;
+        margin-top:5px;
+    }
+
+    button:hover {
+        opacity:0.9;
+    }
+
+    .navbar {
+        position:fixed;
+        bottom:0;
+        width:100%;
+        background:white;
+        border-top:1px solid #ccc;
+        padding:12px 0;
+        display:flex;
+        justify-content:space-around;
+    }
+
+    .navbar a {
+        text-decoration:none;
+        color:#6d87ff;
+        font-weight:bold;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h2>Suporte</h2>
+    <p>Precisa de ajuda? Envie sua mensagem e retornaremos o mais rápido possível.</p>
+
+    <input type="text" placeholder="Seu nome">
+    <input type="email" placeholder="Seu email">
+    <textarea placeholder="Descreva seu problema..."></textarea>
+
+    <button onclick="alert('Mensagem enviada!')">Enviar</button>
+</div>
+
+<div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="post.html">Postar</a>
+    <a href="perfil.html">Perfil</a>
+</div>
+
+</body>
+</html>
